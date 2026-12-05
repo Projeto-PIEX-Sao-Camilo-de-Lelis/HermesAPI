@@ -10,7 +10,7 @@ namespace Hermes.Controllers;
 public class VisitorController : ControllerBase
 {
     private readonly IVisitorService _visitorService;
-    
+
     public VisitorController(IVisitorService visitorService)
     {
         _visitorService = visitorService;
@@ -36,7 +36,7 @@ public class VisitorController : ControllerBase
         }
         catch (Exception ex)
         {
-            return StatusCode(500, new { message = "Erro ao registrar visita" });
+            return StatusCode(500, new { message = "Erro ao registrar visita", ex });
         }
     }
 
@@ -70,16 +70,16 @@ public class VisitorController : ControllerBase
             startDate = DateTime.UtcNow.Date;
             endDate = startDate.AddDays(1);
         }
-        
+
         endDate = endDate.Date.AddDays(1).AddMilliseconds(-1);
 
         if (startDate > endDate)
         {
             return BadRequest(new { message = "A data inicial deve ser anterior à data final" });
         }
-        
+
         var visitsByDate = await _visitorService.GetVisitorsByDateAsync(startDate, endDate);
-        
+
         var result = new Dictionary<string, int>();
         foreach (var entry in visitsByDate)
         {

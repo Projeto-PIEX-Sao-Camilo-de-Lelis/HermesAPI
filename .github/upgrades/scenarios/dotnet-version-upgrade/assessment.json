@@ -1,0 +1,2390 @@
+{
+  "assessmentRevision": "fe74513c-6236-41e7-8460-526753865f70",
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net11.0",
+    "targetDisplayName": ".NETCoreApp,Version=v11.0"
+  },
+  "analysisStartTime": "2026-12-05T13:26:13.1445744Z",
+  "analysisEndTime": "2026-12-05T13:26:17.1945023Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 9,
+      "incidents": 79,
+      "effort": 79
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 7,
+        "Optional": 2,
+        "Potential": 70,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 8,
+        "Project": 1,
+        "Api": 70
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "Hermes.csproj",
+      "startingProject": true,
+      "issues": 8,
+      "storyPoints": 79,
+      "properties": {
+        "appName": "Hermes",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 76,
+        "numberOfCodeFiles": 74,
+        "linesTotal": 3619,
+        "linesOfCode": 3602,
+        "totalApiScanned": 3930,
+        "minLinesOfCodeToChange": 70,
+        "maxLinesOfCodeToChange": 70
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "9db96d42-28be-4f34-9220-eb42d985fbbf",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 11.0.0",
+              "protected": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 11.0.0"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 11.0.0",
+            "protectedSnippet": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 11.0.0",
+            "label": "Microsoft.AspNetCore.Authentication.JwtBearer 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "11.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "74945557-8dc6-44f6-85d3-d56e61ae3e03",
+          "ruleId": "NuGet.0003",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Mvc.Abstractions, 2.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+              "protected": "Microsoft.AspNetCore.Mvc.Abstractions, 2.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Microsoft.AspNetCore.Mvc.Abstractions, 2.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "protectedSnippet": "Microsoft.AspNetCore.Mvc.Abstractions, 2.3.0\n\nRecommendation:\n\nPackage functionality included with new framework reference",
+            "label": "Microsoft.AspNetCore.Mvc.Abstractions 2.3.0",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Mvc.Abstractions",
+              "PackageVersion": "2.3.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "632cec6a-3880-408a-8723-f66d09130c3b",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 11.0.0",
+              "protected": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 11.0.0"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 11.0.0",
+            "protectedSnippet": "Microsoft.Extensions.Configuration.Json, 8.0.0\n\nRecommendation:\n\nRemove Microsoft.Extensions.Configuration.Json, and replace with new package Microsoft.Extensions.Configuration.Json 11.0.0",
+            "label": "Microsoft.Extensions.Configuration.Json 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.Extensions.Configuration.Json",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": "11.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "0a7614af-789a-4bd1-a1ec-183103c64797",
+          "ruleId": "NuGet.0001",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.2\n\nRecommendation:\n\nNo supported version found",
+              "protected": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.2\n\nRecommendation:\n\nNo supported version found"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.2\n\nRecommendation:\n\nNo supported version found",
+            "protectedSnippet": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets, 1.21.2\n\nRecommendation:\n\nNo supported version found",
+            "label": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets 1.21.2",
+            "properties": {
+              "PackageId": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets",
+              "PackageVersion": "1.21.2",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "3fe6bb2f-d48a-416f-abc5-293acc64a5d2",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+              "protected": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "protectedSnippet": "Newtonsoft.Json, 13.0.3\n\nRecommendation:\n\nRemove Newtonsoft.Json, and replace with new package Newtonsoft.Json 13.0.4",
+            "label": "Newtonsoft.Json 13.0.3",
+            "properties": {
+              "PackageId": "Newtonsoft.Json",
+              "PackageVersion": "13.0.3",
+              "PackageNewVersion": "13.0.4",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "33fefbd3-7cc9-4514-a45a-d7b734284bb6",
+          "ruleId": "NuGet.0002",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.Text.Json, 8.0.5\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 11.0.0",
+              "protected": "System.Text.Json, 8.0.5\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 11.0.0"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "System.Text.Json, 8.0.5\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 11.0.0",
+            "protectedSnippet": "System.Text.Json, 8.0.5\n\nRecommendation:\n\nRemove System.Text.Json, and replace with new package System.Text.Json 11.0.0",
+            "label": "System.Text.Json 8.0.5",
+            "properties": {
+              "PackageId": "System.Text.Json",
+              "PackageVersion": "8.0.5",
+              "PackageNewVersion": "11.0.0",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "f25c4eb6-9f2c-46e2-97a3-28a20fef001d",
+          "ruleId": "NuGet.0005",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.IdentityModel.Tokens, 8.0.0\n\nRecommendation:\n\nMove to latest Microsoft.IdentityModel.Tokens. See https://aka.ms/IdentityModel/LTS,\nRemove Microsoft.IdentityModel.Tokens, and replace with new package Microsoft.IdentityModel.Tokens, 8.25.0",
+              "protected": "Microsoft.IdentityModel.Tokens, 8.0.0\n\nRecommendation:\n\nMove to latest Microsoft.IdentityModel.Tokens. See https://aka.ms/IdentityModel/LTS,\nRemove Microsoft.IdentityModel.Tokens, and replace with new package Microsoft.IdentityModel.Tokens, 8.25.0"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Microsoft.IdentityModel.Tokens, 8.0.0\n\nRecommendation:\n\nMove to latest Microsoft.IdentityModel.Tokens. See https://aka.ms/IdentityModel/LTS,\nRemove Microsoft.IdentityModel.Tokens, and replace with new package Microsoft.IdentityModel.Tokens, 8.25.0",
+            "protectedSnippet": "Microsoft.IdentityModel.Tokens, 8.0.0\n\nRecommendation:\n\nMove to latest Microsoft.IdentityModel.Tokens. See https://aka.ms/IdentityModel/LTS,\nRemove Microsoft.IdentityModel.Tokens, and replace with new package Microsoft.IdentityModel.Tokens, 8.25.0",
+            "label": "Microsoft.IdentityModel.Tokens 8.0.0",
+            "properties": {
+              "PackageId": "Microsoft.IdentityModel.Tokens",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "bbb0ed05-c8ac-483c-b19f-d53d3d0a8a22",
+          "ruleId": "NuGet.0005",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "System.IdentityModel.Tokens.Jwt, 8.0.0\n\nRecommendation:\n\nMove to latest https://aka.ms/IdentityModel/LTS\nRemove System.IdentityModel.Tokens.Jwt, and replace with new package System.IdentityModel.Tokens.Jwt, 8.25.0",
+              "protected": "System.IdentityModel.Tokens.Jwt, 8.0.0\n\nRecommendation:\n\nMove to latest https://aka.ms/IdentityModel/LTS\nRemove System.IdentityModel.Tokens.Jwt, and replace with new package System.IdentityModel.Tokens.Jwt, 8.25.0"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "System.IdentityModel.Tokens.Jwt, 8.0.0\n\nRecommendation:\n\nMove to latest https://aka.ms/IdentityModel/LTS\nRemove System.IdentityModel.Tokens.Jwt, and replace with new package System.IdentityModel.Tokens.Jwt, 8.25.0",
+            "protectedSnippet": "System.IdentityModel.Tokens.Jwt, 8.0.0\n\nRecommendation:\n\nMove to latest https://aka.ms/IdentityModel/LTS\nRemove System.IdentityModel.Tokens.Jwt, and replace with new package System.IdentityModel.Tokens.Jwt, 8.25.0",
+            "label": "System.IdentityModel.Tokens.Jwt 8.0.0",
+            "properties": {
+              "PackageId": "System.IdentityModel.Tokens.Jwt",
+              "PackageVersion": "8.0.0",
+              "PackageNewVersion": null,
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "4f9da062-9dae-43bf-bcbf-f24e1811a86c",
+          "ruleId": "Project.0002",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Current target framework: net8.0\nRecommended target framework: net11.0",
+              "protected": "Current target framework: net8.0\nRecommended target framework: net11.0"
+            },
+            "kind": "File",
+            "path": "Hermes.csproj",
+            "snippet": "Current target framework: net8.0\nRecommended target framework: net11.0",
+            "protectedSnippet": "Current target framework: net8.0\nRecommended target framework: net11.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net11.0"
+            }
+          }
+        },
+        {
+          "incidentId": "4511c563-533e-4c8f-8d4e-d01ffd44affa",
+          "ruleId": "Api.0003",
+          "description": "Nullable JsonDocument properties deserialize to JsonValueKind.Null ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using var document = JsonDocument.Parse(content);",
+              "protected": "T:System.Text.Json.JsonDocument"
+            },
+            "kind": "File",
+            "path": "Core/Services/VisitorService.cs",
+            "snippet": "using var document = JsonDocument.Parse(content);",
+            "protectedSnippet": "T:System.Text.Json.JsonDocument",
+            "label": "T:System.Text.Json.JsonDocument",
+            "properties": {
+              "CharCount": "3075"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/serialization/9.0/jsondocument-props.md",
+                "isCustom": false
+              }
+            ],
+            "line": 72,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "8e9aabf2-e030-4317-8189-1481e278edbb",
+          "ruleId": "Api.0003",
+          "description": "Breaking change - Streaming HTTP responses enabled by default in browser HTTP clients ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var content = await response.Content.ReadAsStringAsync();",
+              "protected": "T:System.Net.Http.HttpContent"
+            },
+            "kind": "File",
+            "path": "Core/Services/VisitorService.cs",
+            "snippet": "var content = await response.Content.ReadAsStringAsync();",
+            "protectedSnippet": "T:System.Net.Http.HttpContent",
+            "label": "T:System.Net.Http.HttpContent",
+            "properties": {
+              "CharCount": "3075"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/default-http-streaming.md",
+                "isCustom": false
+              }
+            ],
+            "line": 71,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "dee66fc1-158d-464e-a7e6-cf93c7977e92",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var path = uri.AbsolutePath;",
+              "protected": "P:System.Uri.AbsolutePath"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "var path = uri.AbsolutePath;",
+            "protectedSnippet": "P:System.Uri.AbsolutePath",
+            "label": "P:System.Uri.AbsolutePath",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 134,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "9d7dcd1b-71d1-414e-96e5-eea2a1149a18",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var uri = new Uri(imageUrl);",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "var uri = new Uri(imageUrl);",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 133,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "69e6d8df-d9e9-45d2-b4cc-d2d6c26e6713",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var uri = new Uri(imageUrl);",
+              "protected": "M:System.Uri.#ctor(System.String)"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "var uri = new Uri(imageUrl);",
+            "protectedSnippet": "M:System.Uri.#ctor(System.String)",
+            "label": "M:System.Uri.#ctor(System.String)",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 133,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "86eedbc7-cd06-4ab6-8c03-f8bdfcd92ed1",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return uploadResult.SecureUrl.ToString();",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "return uploadResult.SecureUrl.ToString();",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 93,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a2bec0a4-3cd9-475f-82c7-2a7fbeecd9d6",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: MemoryStream maximum capacity updated and exception behavior changed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using var optimizedStream = new MemoryStream();",
+              "protected": "M:System.IO.MemoryStream.#ctor"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "using var optimizedStream = new MemoryStream();",
+            "protectedSnippet": "M:System.IO.MemoryStream.#ctor",
+            "label": "M:System.IO.MemoryStream.#ctor",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/core-libraries/11/memorystream-max-capacity.md",
+                "isCustom": false
+              }
+            ],
+            "line": 73,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "a6640a09-0378-48a8-b2fe-8f938eb946bf",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: MemoryStream maximum capacity updated and exception behavior changed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using var stream = new MemoryStream(imageBytes);",
+              "protected": "M:System.IO.MemoryStream.#ctor(System.Byte[])"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "using var stream = new MemoryStream(imageBytes);",
+            "protectedSnippet": "M:System.IO.MemoryStream.#ctor(System.Byte[])",
+            "label": "M:System.IO.MemoryStream.#ctor(System.Byte[])",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/core-libraries/11/memorystream-max-capacity.md",
+                "isCustom": false
+              }
+            ],
+            "line": 71,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "3ff09b4b-449f-41cd-8ef9-5150ee6949c5",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: URI length limits removed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return uploadResult.SecureUrl.ToString();",
+              "protected": "T:System.Uri"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "return uploadResult.SecureUrl.ToString();",
+            "protectedSnippet": "T:System.Uri",
+            "label": "T:System.Uri",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/10.0/uri-length-limits-removed.md",
+                "isCustom": false
+              }
+            ],
+            "line": 58,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "455d6045-adda-47eb-b42c-dc22e08c0829",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: MemoryStream maximum capacity updated and exception behavior changed ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "using var optimizedStream = new MemoryStream();",
+              "protected": "M:System.IO.MemoryStream.#ctor"
+            },
+            "kind": "File",
+            "path": "Core/Services/ImageService.cs",
+            "snippet": "using var optimizedStream = new MemoryStream();",
+            "protectedSnippet": "M:System.IO.MemoryStream.#ctor",
+            "label": "M:System.IO.MemoryStream.#ctor",
+            "properties": {
+              "CharCount": "6389"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/core-libraries/11/memorystream-max-capacity.md",
+                "isCustom": false
+              }
+            ],
+            "line": 36,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "1c3e40e2-38b2-4468-b3b7-42b06ca5ac43",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return tokenHandler.WriteToken(token);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)"
+            },
+            "kind": "File",
+            "path": "Core/Services/AuthService.cs",
+            "snippet": "return tokenHandler.WriteToken(token);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)",
+            "properties": {
+              "CharCount": "2595"
+            },
+            "line": 40,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "4aecd8c6-c7d7-4b85-acaf-24330d6a74a9",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var token = tokenHandler.CreateToken(GetTokenDescriptor(user));",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateToken(Microsoft.IdentityModel.Tokens.SecurityTokenDescriptor)"
+            },
+            "kind": "File",
+            "path": "Core/Services/AuthService.cs",
+            "snippet": "var token = tokenHandler.CreateToken(GetTokenDescriptor(user));",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateToken(Microsoft.IdentityModel.Tokens.SecurityTokenDescriptor)",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.CreateToken(Microsoft.IdentityModel.Tokens.SecurityTokenDescriptor)",
+            "properties": {
+              "CharCount": "2595"
+            },
+            "line": 39,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "afad35ec-80d8-4d2c-8e04-f450a2744a2a",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var tokenHandler = new JwtSecurityTokenHandler();",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler"
+            },
+            "kind": "File",
+            "path": "Core/Services/AuthService.cs",
+            "snippet": "var tokenHandler = new JwtSecurityTokenHandler();",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler",
+            "properties": {
+              "CharCount": "2595"
+            },
+            "line": 38,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "bf455b72-03d8-43fd-a363-b46b3fa76859",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var tokenHandler = new JwtSecurityTokenHandler();",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor"
+            },
+            "kind": "File",
+            "path": "Core/Services/AuthService.cs",
+            "snippet": "var tokenHandler = new JwtSecurityTokenHandler();",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor",
+            "properties": {
+              "CharCount": "2595"
+            },
+            "line": 38,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0def5e2a-6030-4645-87d9-d24c15f6e0ad",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(Dictionary\u003Cstring, int\u003E), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/VisitorController.cs",
+            "snippet": "ProducesResponseType(typeof(Dictionary\u003Cstring, int\u003E), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3443"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 62,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "2d20e818-8c98-44da-a242-cad22a4efa08",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(Dictionary\u003Cstring, int\u003E), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/VisitorController.cs",
+            "snippet": "ProducesResponseType(typeof(Dictionary\u003Cstring, int\u003E), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3443"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 53,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "075f613c-f098-4b9c-89ce-ecf5894db977",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(int), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/VisitorController.cs",
+            "snippet": "ProducesResponseType(typeof(int), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3443"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 44,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "52b16057-d24e-40e6-8f7e-952b6b316ae9",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/VisitorController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3443"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 20,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "6a1af851-7593-4a2d-814f-4be6247ab189",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/VisitorController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3443"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 20,
+            "column": 5
+          }
+        },
+        {
+          "incidentId": "4b84ab65-941b-46e2-a947-cc138a622745",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 94,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "24c8a46c-34cb-4749-86f3-827813827ec3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 94,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "50318903-70cb-4988-9dfc-0dd0fd445fcf",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 65,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "a5145007-5d39-48c1-b2cc-fdf885c0e6d5",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 65,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "37a61576-bce8-4631-b963-a1796fb1646b",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 65,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "3ed3be21-7dc2-4765-8589-90b4f833dadc",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status201Created)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status201Created)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 47,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "32593e92-724a-4666-985a-89ec3fd5f188",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status201Created)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status201Created)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 47,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "da8d110c-7ec4-47f8-85b6-2f4adc9f375c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 32,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "9c776c7c-0caa-4829-a0eb-f07d6c0e34c7",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(UserResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 32,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "283156e2-494e-4bab-bb4a-e67f9ada39ac",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(IEnumerable\u003CUserResponseDto\u003E), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/UserController.cs",
+            "snippet": "ProducesResponseType(typeof(IEnumerable\u003CUserResponseDto\u003E), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "3849"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 22,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "667cdb22-dd3d-4283-a410-5c5d2b714200",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/ServiceStatusController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "2052"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 18,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "f7c643b2-9750-4a90-8399-2561fb26ec43",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/ImageController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "4251"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 63,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "1ff2004a-11c2-473b-be2a-402ef577e5b2",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/ImageController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "4251"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 63,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "330a214c-a082-4725-99fc-a940f38e8f67",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(ImageUploadResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/ImageController.cs",
+            "snippet": "ProducesResponseType(typeof(ImageUploadResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "4251"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 23,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "f2a0174a-12ab-47b7-89b6-5a977aa354ca",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(ImageUploadResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/ImageController.cs",
+            "snippet": "ProducesResponseType(typeof(ImageUploadResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "4251"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 23,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "52507cb3-2fb3-4f8b-8b07-fe1f18dcd100",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 133,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "85db7e1c-3001-40df-ab4e-9e789e4e8828",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 133,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "b8d676ab-bdbb-4fae-8aff-d6316bffd780",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 103,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "aff41ffa-8dfb-4735-b303-04d62fea9849",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 103,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "65d03a67-4baa-4dcc-9406-90593e8daeb3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status204NoContent)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status204NoContent)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 103,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "17fa2d70-ea5f-4d05-aab8-f7b7d7f3e063",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status201Created)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status201Created)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 75,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "49b4c13d-cfa7-438f-848d-438081116ad3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status201Created)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status201Created)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 75,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "dd05ba93-9f14-4951-88f5-55735393d1e3",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 59,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "fcd7a059-5f2c-4574-8550-64f081425cdf",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 59,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "4b47f548-f9e1-47d3-bf5b-e7f251b34a31",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 43,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "9fa5f2a1-b1c9-4857-98cc-efd5790fcbb1",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(BlogPostResponseDto), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 43,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "cc523b12-0e2b-4576-a792-6f118b30b710",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(PagedResponseDto\u003CBlogPostSimplifiedResponseDto\u003E), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/BlogPostController.cs",
+            "snippet": "ProducesResponseType(typeof(PagedResponseDto\u003CBlogPostSimplifiedResponseDto\u003E), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "5961"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 25,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "b2ab3281-cacc-40b9-9674-f02a7ca56823",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(string), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/AuthController.cs",
+            "snippet": "ProducesResponseType(typeof(string), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "1325"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 19,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "d4cadcb3-3ae2-4551-9ea5-2d6ff5d5db6c",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(typeof(string), StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/AuthController.cs",
+            "snippet": "ProducesResponseType(typeof(string), StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "1325"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 19,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "4115af03-54e3-4701-a560-ad8118a0ec36",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/AdminController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "908"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 20,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "ed6e902d-10df-4040-9c63-e0752d7014ab",
+          "ruleId": "Api.0003",
+          "description": "Breaking change: OpenAPI document includes all ProducesResponseType entries per status code ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "ProducesResponseType(StatusCodes.Status200OK)",
+              "protected": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute"
+            },
+            "kind": "File",
+            "path": "Controllers/AdminController.cs",
+            "snippet": "ProducesResponseType(StatusCodes.Status200OK)",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "label": "T:Microsoft.AspNetCore.Mvc.ProducesResponseTypeAttribute",
+            "properties": {
+              "CharCount": "908"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/AspNetCore.Docs/blob/main/aspnetcore/breaking-changes/11/openapi-multiple-produces-per-status.md",
+                "isCustom": false
+              }
+            ],
+            "line": 20,
+            "column": 9
+          }
+        },
+        {
+          "incidentId": "a005e221-c8d7-40ef-9a42-56fb6bf49024",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.MessageReceivedContext.Token"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.MessageReceivedContext.Token",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.MessageReceivedContext.Token",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 74,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "65aa8a9f-5e2b-4462-8df2-0b40e45123bc",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnMessageReceived"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnMessageReceived",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.OnMessageReceived",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 70,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "4290e7c8-5817-40c5-86c9-46746a8740d6",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 70,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "4386c025-a54f-4312-9c8c-85243a322de7",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+              "protected": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.#ctor"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+            "protectedSnippet": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.#ctor",
+            "label": "M:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents.#ctor",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 70,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "2bc4ec53-7a49-454b-b6f1-879fd7062372",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerEvents",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 70,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "481be293-825b-4c31-81b4-70512611824a",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.Events"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.Events",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.Events",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 70,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "f1fae2bf-fd98-40c9-965a-5effb72a70cb",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 59,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "6cfc3258-9c8d-4572-8d37-f06a49b06d18",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.SaveToken = true;",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.SaveToken"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.SaveToken = true;",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.SaveToken",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.SaveToken",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 58,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "ea7c7736-db96-4a54-960d-dff5c2b13099",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "options.RequireHttpsMetadata = true;",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.RequireHttpsMetadata"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "options.RequireHttpsMetadata = true;",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.RequireHttpsMetadata",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.RequireHttpsMetadata",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 57,
+            "column": 16
+          }
+        },
+        {
+          "incidentId": "1ecf182b-5471-435c-bd69-0c506fa9d273",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "25132281-a9f4-4f78-b5b9-95924b4364e5",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+              "protected": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+            "protectedSnippet": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "label": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "340450f6-dc1c-4f9d-909c-cc40ebc96ca1",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JwtBearerDefaults.AuthenticationScheme;",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "return JwtBearerDefaults.AuthenticationScheme;",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 31,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "e0404804-6653-4666-80bc-712d8ec12767",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JwtBearerDefaults.AuthenticationScheme;",
+              "protected": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "return JwtBearerDefaults.AuthenticationScheme;",
+            "protectedSnippet": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "label": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 31,
+            "column": 20
+          }
+        },
+        {
+          "incidentId": "ace0bc12-1406-4411-a6b5-9617ef48ae28",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JwtBearerDefaults.AuthenticationScheme;",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "return JwtBearerDefaults.AuthenticationScheme;",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 28,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "15ca4069-7583-4d66-9b4b-853b82473690",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JwtBearerDefaults.AuthenticationScheme;",
+              "protected": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "return JwtBearerDefaults.AuthenticationScheme;",
+            "protectedSnippet": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "label": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 28,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "9e4837e2-6fd6-471d-b0e7-896ed846d92b",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JwtBearerDefaults.AuthenticationScheme;",
+              "protected": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "return JwtBearerDefaults.AuthenticationScheme;",
+            "protectedSnippet": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "label": "T:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 22,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "4863367b-d882-479d-ae88-a6c9fa8c74e0",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return JwtBearerDefaults.AuthenticationScheme;",
+              "protected": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "return JwtBearerDefaults.AuthenticationScheme;",
+            "protectedSnippet": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "label": "F:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 22,
+            "column": 24
+          }
+        },
+        {
+          "incidentId": "d075ab43-d23c-4f9b-90da-1eb2ec427eff",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+              "protected": "T:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+            "protectedSnippet": "T:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions",
+            "label": "T:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "1bddb64f-9c13-4111-817f-582ae46aceea",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+              "protected": "M:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions.AddJwtBearer(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.String,System.Action{Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions})"
+            },
+            "kind": "File",
+            "path": "Configs/Authentication/AuthConfiguration.cs",
+            "snippet": "services.AddAuthentication(options =\u003E\n            {\n                options.DefaultScheme = AuthConstants.DefaultSchemeName;\n            })\n            .AddPolicyScheme(AuthConstants.DefaultSchemeName, \u0022Autentica\u00E7\u00E3o por Bearer ou Cookie\u0022, options =\u003E\n            {\n                options.ForwardDefaultSelector = context =\u003E\n                {\n                    if (context.Request.Cookies.ContainsKey(AuthConstants.AuthTokenCookieName))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    string authHeader = context.Request.Headers.Authorization!;\n                    if (!string.IsNullOrEmpty(authHeader) \u0026\u0026 authHeader.StartsWith(\u0022Bearer \u0022))\n                    {\n                        return JwtBearerDefaults.AuthenticationScheme;\n                    }\n\n                    return JwtBearerDefaults.AuthenticationScheme;\n                };\n            })\n            .AddCookie(CookieAuthenticationDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.Cookie.Name = AuthConstants.AuthTokenCookieName;\n                options.Cookie.SameSite = SameSiteMode.None;\n                options.Cookie.SecurePolicy = CookieSecurePolicy.Always;\n                options.ExpireTimeSpan = TimeSpan.FromHours(1);\n\n                options.Events = new CookieAuthenticationEvents\n                {\n                    OnRedirectToLogin = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status401Unauthorized;\n                        return Task.CompletedTask;\n                    },\n                    OnRedirectToAccessDenied = context =\u003E\n                    {\n                        context.Response.StatusCode = StatusCodes.Status403Forbidden;\n                        return Task.CompletedTask;\n                    }\n                };\n            })\n            .AddJwtBearer(JwtBearerDefaults.AuthenticationScheme, options =\u003E\n            {\n                options.RequireHttpsMetadata = true;\n                options.SaveToken = true;\n                options.TokenValidationParameters = new TokenValidationParameters\n                {\n                    ValidateIssuer = true,\n                    ValidateAudience = true,\n                    ValidateLifetime = true,\n                    ValidateIssuerSigningKey = true,\n                    ValidIssuer = Environment.GetEnvironmentVariable(\u0022JWT_ISSUER\u0022),\n                    ValidAudience = Environment.GetEnvironmentVariable(\u0022JWT_AUDIENCE\u0022),\n                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(Environment.GetEnvironmentVariable(\u0022JWT_PRIVATE_KEY\u0022)!))\n                };\n\n                options.Events = new JwtBearerEvents\n                {\n                    OnMessageReceived = context =\u003E\n                    {\n                        context.Token = context.Request.Cookies[AuthConstants.AuthTokenCookieName];\n                        return Task.CompletedTask;\n                    }\n                };\n            });",
+            "protectedSnippet": "M:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions.AddJwtBearer(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.String,System.Action{Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions})",
+            "label": "M:Microsoft.Extensions.DependencyInjection.JwtBearerExtensions.AddJwtBearer(Microsoft.AspNetCore.Authentication.AuthenticationBuilder,System.String,System.Action{Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions})",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "3563"
+            },
+            "line": 12,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "c4b1d6c7-d474-4a8f-8c1e-4b0c1ca482aa",
+          "ruleId": "Api.0003",
+          "description": "URI query redaction in IHttpClientFactory logs ",
+          "projectPath": "Hermes.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "builder.Services.AddHttpClient();",
+              "protected": "M:Microsoft.Extensions.DependencyInjection.HttpClientFactoryServiceCollectionExtensions.AddHttpClient(Microsoft.Extensions.DependencyInjection.IServiceCollection)"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "builder.Services.AddHttpClient();",
+            "protectedSnippet": "M:Microsoft.Extensions.DependencyInjection.HttpClientFactoryServiceCollectionExtensions.AddHttpClient(Microsoft.Extensions.DependencyInjection.IServiceCollection)",
+            "label": "M:Microsoft.Extensions.DependencyInjection.HttpClientFactoryServiceCollectionExtensions.AddHttpClient(Microsoft.Extensions.DependencyInjection.IServiceCollection)",
+            "properties": {
+              "CharCount": "3008"
+            },
+            "links": [
+              {
+                "title": "API documentation",
+                "url": "https://github.com/dotnet/docs/blob/main/docs/core/compatibility/networking/9.0/query-redaction-logs.md",
+                "isCustom": false
+              }
+            ],
+            "line": 44,
+            "column": 12
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "IdentityModel",
+          "incidents": [
+            "bf455b72-03d8-43fd-a363-b46b3fa76859",
+            "afad35ec-80d8-4d2c-8e04-f450a2744a2a",
+            "4aecd8c6-c7d7-4b85-acaf-24330d6a74a9",
+            "1c3e40e2-38b2-4468-b3b7-42b06ca5ac43"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "NuGet package upgrade is recommended for selected target framework.\n\nStandard .NET packages are recommended to have versions matching version of .NET that project targets.\n\nSome other packages also are known to work better for selected target frameworks.",
+      "label": "NuGet package upgrade is recommended",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0003": {
+      "id": "NuGet.0003",
+      "isFeature": false,
+      "description": "NuGet package functionality is included with framework reference.\n\nPackage needs to be removed.",
+      "label": "NuGet package functionality is included with framework reference",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262609",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0001": {
+      "id": "NuGet.0001",
+      "isFeature": false,
+      "description": "NuGet package is incompatible with selected target framework.\n\nPackage needs to be upgraded to a version supporting selected project target framework. If there no new package versions supporting new target framework, different package needs to be used and all code needs to be upgraded to new API.",
+      "label": "NuGet package is incompatible",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262529",
+          "isCustom": false
+        }
+      ]
+    },
+    "NuGet.0005": {
+      "id": "NuGet.0005",
+      "isFeature": false,
+      "description": "NuGet package is deprecated.\n\nGo to its documentation and if there is a guidance for replacement of functionality provided by this package.",
+      "label": "NuGet package is deprecated",
+      "severity": "Optional",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262531",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "Project\u0027s target framework(s) needs to be changed to the new target framework that you selected for this upgrade.\n\nDuring upgrade target framework will be adjusted to corresponding platform when applicable. In some cases project would result in multiple target frameworks after the upgrade if it was using features that now have their own platforms in modern .NET frameworks (windows, iOS, Android etc).",
+      "label": "Project\u0027s target framework(s) needs to be changed",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Overview of porting from .NET Framework to .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": ".NET project SDKs",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0003": {
+      "id": "Api.0003",
+      "isFeature": false,
+      "description": "API has a behavioral change in selected .NET version: code and binaries may behave differently at runtime without needing recompilation, but the new behavior might be undesirable and require updates.",
+      "label": "Behavioral change in selected .NET version",
+      "severity": "Potential",
+      "effort": 1
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "API is binary incompatible for selected .NET version: affects existing binaries, often requiring recompilation, because the API has changed in a way that prevents older binaries from loading or executing.",
+      "label": "Binary incompatible for selected .NET version",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "API is source incompatible for selected .NET version: requires code changes to compile successfully when targeting a new version, such as removing obsolete APIs or changing method signatures.",
+      "label": "Source incompatible for selected .NET version",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Breaking changes in .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "IdentityModel": {
+      "id": "IdentityModel",
+      "isFeature": false,
+      "description": "Windows Identity Foundation (WIF), SAML, and claims-based authentication APIs that have been replaced by modern identity libraries. WIF was the original identity framework for .NET Framework. Migrate to Microsoft.IdentityModel.* packages (modern identity stack).",
+      "label": "IdentityModel \u0026 Claims-based Security",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Microsoft.IdentityModel packages",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341614",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}

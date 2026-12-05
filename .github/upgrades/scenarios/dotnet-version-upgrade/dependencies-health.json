@@ -1,0 +1,3747 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 122,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net11.0",
+    "packages": [
+      {
+        "name": "AWSSDK.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "AWSSDK.Extensions.NETCore.Setup",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "BCrypt.Net-Next",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.0.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "CloudinaryDotNet",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.27.5",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.27.5",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Dapper",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.1.66",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.1.66",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "DotNetEnv",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.1.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "11.0.0",
+        "isCompatible": true,
+        "description": "NuGet package upgrade is recommended",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "11.0.0"
+        }
+      },
+      {
+        "name": "Microsoft.AspNetCore.Http.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Http.Features",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Mvc.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.0",
+        "isCompatible": true,
+        "description": "NuGet package functionality is included with framework reference",
+        "versions": [
+          {
+            "version": "2.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Routing.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.ApiDescription.Server",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.5",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.5",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.FileExtensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "11.0.0",
+        "isCompatible": true,
+        "description": "NuGet package upgrade is recommended",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "11.0.0"
+        }
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileProviders.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileProviders.Physical",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.FileSystemGlobbing",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.JsonWebTokens",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Logging",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Protocols",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Tokens",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": false,
+        "description": "NuGet package is deprecated",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Net.Http.Headers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NETCore.Platforms",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.NETCore.Targets",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.OpenApi",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.6.14",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.6.14",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.21.2",
+        "isCompatible": false,
+        "description": "NuGet package is incompatible",
+        "versions": [
+          {
+            "version": "1.21.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Win32.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "NETStandard.Library",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.6.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.6.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Newtonsoft.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "13.0.4",
+        "isCompatible": true,
+        "description": "NuGet package upgrade is recommended",
+        "versions": [
+          {
+            "version": "13.0.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "13.0.4"
+        }
+      },
+      {
+        "name": "Npgsql",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Pipelines.Sockets.Unofficial",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.2.8",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.2.8",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.IO.Compression",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.Net.Http",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.Security.Cryptography.Apple",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "SixLabors.ImageSharp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "3.2.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "3.2.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Slugify.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.1.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Sprache",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.3.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "StackExchange.Redis",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "2.8.31",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "2.8.31",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.6.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.6.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore.Swagger",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.6.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.6.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore.SwaggerGen",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.6.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.6.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore.SwaggerUI",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.6.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.6.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.AppContext",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Buffers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.6.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.6.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Collections",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Collections.Concurrent",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Console",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.Debug",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.DiagnosticSource",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.Tools",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.Tracing",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Globalization",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Globalization.Calendars",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Globalization.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IdentityModel.Tokens.Jwt",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": false,
+        "description": "NuGet package is deprecated",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Compression",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Compression.ZipFile",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.FileSystem",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.FileSystem.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Pipelines",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "5.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "5.0.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Linq",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Linq.Expressions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.6.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.6.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Net.Http",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.4",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Net.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Net.Sockets",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ObjectModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Private.Uri",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.2",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Emit",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Emit.ILGeneration",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Emit.Lightweight",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Reflection.TypeExtensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Resources.ResourceManager",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Handles",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.InteropServices",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.InteropServices.RuntimeInformation",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Runtime.Numerics",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Algorithms",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Cng",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Csp",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Encoding",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.OpenSsl",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.X509Certificates",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding.CodePages",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encoding.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encodings.Web",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "11.0.0",
+        "isCompatible": true,
+        "description": "NuGet package upgrade is recommended",
+        "versions": [
+          {
+            "version": "8.0.5",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "11.0.0"
+        }
+      },
+      {
+        "name": "System.Text.RegularExpressions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.1",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Timer",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Xml.ReaderWriter",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Xml.XDocument",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "Hermes"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "Hermes",
+      "path": "Hermes.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net11.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "AWSSDK.Core",
+            "version": "4.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AWSSDK.Extensions.NETCore.Setup \u003E AWSSDK.Core"
+            ]
+          },
+          {
+            "name": "AWSSDK.Extensions.NETCore.Setup",
+            "version": "4.0.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "BCrypt.Net-Next",
+            "version": "4.0.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "CloudinaryDotNet",
+            "version": "1.27.5",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Dapper",
+            "version": "2.1.66",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "DotNetEnv",
+            "version": "3.1.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+            "version": "8.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.0",
+            "upgrade": {
+              "newVersion": "11.0.0"
+            }
+          },
+          {
+            "name": "Microsoft.AspNetCore.Http.Abstractions",
+            "version": "2.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Mvc.Abstractions \u003E Microsoft.AspNetCore.Routing.Abstractions \u003E Microsoft.AspNetCore.Http.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Http.Features",
+            "version": "2.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Mvc.Abstractions \u003E Microsoft.AspNetCore.Routing.Abstractions \u003E Microsoft.AspNetCore.Http.Abstractions \u003E Microsoft.AspNetCore.Http.Features"
+            ]
+          },
+          {
+            "name": "Microsoft.AspNetCore.Mvc.Abstractions",
+            "version": "2.3.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package functionality is included with framework reference",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.AspNetCore.Routing.Abstractions",
+            "version": "2.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Mvc.Abstractions \u003E Microsoft.AspNetCore.Routing.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.ApiDescription.Server",
+            "version": "6.0.5",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Microsoft.Extensions.ApiDescription.Server"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E Microsoft.Extensions.Configuration"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Abstractions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AWSSDK.Extensions.NETCore.Setup \u003E Microsoft.Extensions.Configuration.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.FileExtensions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Json",
+            "version": "8.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.0",
+            "upgrade": {
+              "newVersion": "11.0.0"
+            }
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "8.0.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AWSSDK.Extensions.NETCore.Setup \u003E Microsoft.Extensions.DependencyInjection.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Abstractions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.FileProviders.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileProviders.Physical",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions \u003E Microsoft.Extensions.FileProviders.Physical"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.FileSystemGlobbing",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Extensions.Configuration.Json \u003E Microsoft.Extensions.Configuration.FileExtensions \u003E Microsoft.Extensions.FileProviders.Physical \u003E Microsoft.Extensions.FileSystemGlobbing"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging.Abstractions",
+            "version": "8.0.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AWSSDK.Extensions.NETCore.Setup \u003E Microsoft.Extensions.Logging.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Primitives",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "AWSSDK.Extensions.NETCore.Setup \u003E Microsoft.Extensions.Configuration.Abstractions \u003E Microsoft.Extensions.Primitives"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Abstractions",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging \u003E Microsoft.IdentityModel.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.JsonWebTokens",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "System.IdentityModel.Tokens.Jwt \u003E Microsoft.IdentityModel.JsonWebTokens"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Logging",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols",
+            "version": "7.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "version": "7.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Tokens",
+            "version": "8.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package is deprecated",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Net.Http.Headers",
+            "version": "2.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Mvc.Abstractions \u003E Microsoft.Net.Http.Headers"
+            ]
+          },
+          {
+            "name": "Microsoft.NETCore.Platforms",
+            "version": "1.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E Microsoft.NETCore.Platforms"
+            ]
+          },
+          {
+            "name": "Microsoft.NETCore.Targets",
+            "version": "1.1.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Collections \u003E Microsoft.NETCore.Targets"
+            ]
+          },
+          {
+            "name": "Microsoft.OpenApi",
+            "version": "1.6.14",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.Swagger \u003E Microsoft.OpenApi"
+            ]
+          },
+          {
+            "name": "Microsoft.VisualStudio.Azure.Containers.Tools.Targets",
+            "version": "1.21.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package is incompatible",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Win32.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E Microsoft.Win32.Primitives"
+            ]
+          },
+          {
+            "name": "NETStandard.Library",
+            "version": "1.6.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library"
+            ]
+          },
+          {
+            "name": "Newtonsoft.Json",
+            "version": "13.0.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "13.0.4",
+            "upgrade": {
+              "newVersion": "13.0.4"
+            }
+          },
+          {
+            "name": "Npgsql",
+            "version": "9.0.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Pipelines.Sockets.Unofficial",
+            "version": "2.2.8",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "StackExchange.Redis \u003E Pipelines.Sockets.Unofficial"
+            ]
+          },
+          {
+            "name": "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.native.System",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System"
+            ]
+          },
+          {
+            "name": "runtime.native.System.IO.Compression",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.IO.Compression \u003E runtime.native.System.IO.Compression"
+            ]
+          },
+          {
+            "name": "runtime.native.System.Net.Http",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Net.Http"
+            ]
+          },
+          {
+            "name": "runtime.native.System.Security.Cryptography.Apple",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms \u003E runtime.native.System.Security.Cryptography.Apple"
+            ]
+          },
+          {
+            "name": "runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms \u003E runtime.native.System.Security.Cryptography.Apple \u003E runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple"
+            ]
+          },
+          {
+            "name": "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E runtime.native.System.Security.Cryptography.OpenSsl \u003E runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "SixLabors.ImageSharp",
+            "version": "3.2.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Slugify.Core",
+            "version": "5.1.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Sprache",
+            "version": "2.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E Sprache"
+            ]
+          },
+          {
+            "name": "StackExchange.Redis",
+            "version": "2.8.31",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Swashbuckle.AspNetCore",
+            "version": "6.6.2",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Swashbuckle.AspNetCore.Swagger",
+            "version": "6.6.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.Swagger"
+            ]
+          },
+          {
+            "name": "Swashbuckle.AspNetCore.SwaggerGen",
+            "version": "6.6.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.SwaggerGen"
+            ]
+          },
+          {
+            "name": "Swashbuckle.AspNetCore.SwaggerUI",
+            "version": "6.6.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.SwaggerUI"
+            ]
+          },
+          {
+            "name": "System.AppContext",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.AppContext"
+            ]
+          },
+          {
+            "name": "System.Buffers",
+            "version": "4.6.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Mvc.Abstractions \u003E Microsoft.Net.Http.Headers \u003E System.Buffers"
+            ]
+          },
+          {
+            "name": "System.Collections",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Collections"
+            ]
+          },
+          {
+            "name": "System.Collections.Concurrent",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Collections.Concurrent"
+            ]
+          },
+          {
+            "name": "System.Console",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Console"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.Debug",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Diagnostics.Debug"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.DiagnosticSource",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Diagnostics.DiagnosticSource"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.Tools",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Diagnostics.Tools"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.Tracing",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Diagnostics.Tracing"
+            ]
+          },
+          {
+            "name": "System.Globalization",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Globalization"
+            ]
+          },
+          {
+            "name": "System.Globalization.Calendars",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Globalization.Calendars"
+            ]
+          },
+          {
+            "name": "System.Globalization.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Globalization.Extensions"
+            ]
+          },
+          {
+            "name": "System.IdentityModel.Tokens.Jwt",
+            "version": "8.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package is deprecated",
+            "compatibility": "newVersionNeeded",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "System.IO",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.IO"
+            ]
+          },
+          {
+            "name": "System.IO.Compression",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.IO.Compression"
+            ]
+          },
+          {
+            "name": "System.IO.Compression.ZipFile",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.IO.Compression.ZipFile"
+            ]
+          },
+          {
+            "name": "System.IO.FileSystem",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.IO.FileSystem"
+            ]
+          },
+          {
+            "name": "System.IO.FileSystem.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.IO.FileSystem.Primitives"
+            ]
+          },
+          {
+            "name": "System.IO.Pipelines",
+            "version": "5.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "StackExchange.Redis \u003E Pipelines.Sockets.Unofficial \u003E System.IO.Pipelines"
+            ]
+          },
+          {
+            "name": "System.Linq",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Linq"
+            ]
+          },
+          {
+            "name": "System.Linq.Expressions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Linq.Expressions"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.6.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Slugify.Core \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Net.Http",
+            "version": "4.3.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http"
+            ]
+          },
+          {
+            "name": "System.Net.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Net.Primitives"
+            ]
+          },
+          {
+            "name": "System.Net.Sockets",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Net.Sockets"
+            ]
+          },
+          {
+            "name": "System.ObjectModel",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.ObjectModel"
+            ]
+          },
+          {
+            "name": "System.Private.Uri",
+            "version": "4.3.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E Sprache \u003E System.Private.Uri"
+            ]
+          },
+          {
+            "name": "System.Reflection",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Reflection"
+            ]
+          },
+          {
+            "name": "System.Reflection.Emit",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.Emit"
+            ]
+          },
+          {
+            "name": "System.Reflection.Emit.ILGeneration",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.Emit.ILGeneration"
+            ]
+          },
+          {
+            "name": "System.Reflection.Emit.Lightweight",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.Emit.Lightweight"
+            ]
+          },
+          {
+            "name": "System.Reflection.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Reflection.Extensions"
+            ]
+          },
+          {
+            "name": "System.Reflection.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Reflection.Primitives"
+            ]
+          },
+          {
+            "name": "System.Reflection.TypeExtensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Linq.Expressions \u003E System.Reflection.TypeExtensions"
+            ]
+          },
+          {
+            "name": "System.Resources.ResourceManager",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Resources.ResourceManager"
+            ]
+          },
+          {
+            "name": "System.Runtime",
+            "version": "4.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Runtime"
+            ]
+          },
+          {
+            "name": "System.Runtime.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Runtime.Extensions"
+            ]
+          },
+          {
+            "name": "System.Runtime.Handles",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Runtime.Handles"
+            ]
+          },
+          {
+            "name": "System.Runtime.InteropServices",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Runtime.InteropServices"
+            ]
+          },
+          {
+            "name": "System.Runtime.InteropServices.RuntimeInformation",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Runtime.InteropServices.RuntimeInformation"
+            ]
+          },
+          {
+            "name": "System.Runtime.Numerics",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Runtime.Numerics"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Algorithms",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.Algorithms"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Cng",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates \u003E System.Security.Cryptography.Cng"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Csp",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates \u003E System.Security.Cryptography.Csp"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Encoding",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.Encoding"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.OpenSsl",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.OpenSsl"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Primitives",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.Primitives"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.X509Certificates",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Security.Cryptography.X509Certificates"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Text.Encoding"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding.CodePages",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Slugify.Core \u003E System.Text.Encoding.CodePages"
+            ]
+          },
+          {
+            "name": "System.Text.Encoding.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Text.Encoding.Extensions"
+            ]
+          },
+          {
+            "name": "System.Text.Encodings.Web",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Mvc.Abstractions \u003E Microsoft.AspNetCore.Routing.Abstractions \u003E Microsoft.AspNetCore.Http.Abstractions \u003E System.Text.Encodings.Web"
+            ]
+          },
+          {
+            "name": "System.Text.Json",
+            "version": "8.0.5",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "Hermes.csproj"
+              }
+            ],
+            "description": "NuGet package upgrade is recommended",
+            "compatibility": "valid",
+            "recommendedVersion": "11.0.0",
+            "upgrade": {
+              "newVersion": "11.0.0"
+            }
+          },
+          {
+            "name": "System.Text.RegularExpressions",
+            "version": "4.3.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Text.RegularExpressions"
+            ]
+          },
+          {
+            "name": "System.Threading",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Threading"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "CloudinaryDotNet \u003E System.Net.Http \u003E System.Threading.Tasks"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks.Extensions",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Xml.ReaderWriter \u003E System.Threading.Tasks.Extensions"
+            ]
+          },
+          {
+            "name": "System.Threading.Timer",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Threading.Timer"
+            ]
+          },
+          {
+            "name": "System.Xml.ReaderWriter",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Xml.ReaderWriter"
+            ]
+          },
+          {
+            "name": "System.Xml.XDocument",
+            "version": "4.3.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "DotNetEnv \u003E NETStandard.Library \u003E System.Xml.XDocument"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      }
+    }
+  ]
+}

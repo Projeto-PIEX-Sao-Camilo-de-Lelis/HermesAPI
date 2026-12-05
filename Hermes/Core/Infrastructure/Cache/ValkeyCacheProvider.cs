@@ -97,7 +97,7 @@ namespace Hermes.Core.Infrastructure.Cache
                     return null;
                 }
 
-                return JsonSerializer.Deserialize<T>(value!);
+                return JsonSerializer.Deserialize<T>(value.ToString());
             }
             catch (Exception ex)
             {

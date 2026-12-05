@@ -13,7 +13,7 @@ namespace Hermes.Core.Services
         private readonly ILogger<BlogPostService> _logger;
 
         public BlogPostService(
-            IBlogPostRepository postRepository, 
+            IBlogPostRepository postRepository,
             IBlogPostCacheService cacheService,
             ILogger<BlogPostService> logger)
         {

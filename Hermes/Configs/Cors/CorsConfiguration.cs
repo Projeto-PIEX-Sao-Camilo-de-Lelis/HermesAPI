@@ -9,7 +9,7 @@
                 options.AddPolicy("AllowSpecificOrigins", builder =>
                 {
                     builder.WithOrigins(
-                            "https://casacamilodelelis.org",
+                            "https://casacamilodelelis.netlify.app",
                             "https://static.cloudflareinsights.com",
                             "http://localhost:5173"
                         )

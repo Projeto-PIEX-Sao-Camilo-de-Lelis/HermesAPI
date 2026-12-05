@@ -3,9 +3,7 @@ using CloudinaryDotNet.Actions;
 using Hermes.Configs.Cloudinary;
 using Hermes.Configs.Constants;
 using Hermes.Core.Interfaces.Service;
-using SixLabors.ImageSharp;
-using SixLabors.ImageSharp.Processing;
-using Size = SixLabors.ImageSharp.Size;
+using SkiaSharp;
 
 namespace Hermes.Core.Services
 {
@@ -33,10 +31,7 @@ namespace Hermes.Core.Services
             try
             {
                 using var stream = imageFile.OpenReadStream();
-                using var optimizedImage = await OptimizeImageAsync(stream);
-                using var optimizedStream = new MemoryStream();
-                await optimizedImage.SaveAsJpegAsync(optimizedStream);
-                optimizedStream.Position = 0;
+                using var optimizedStream = OptimizeImage(stream);
 
                 var uploadParams = new ImageUploadParams
                 {
@@ -70,9 +65,7 @@ namespace Hermes.Core.Services
             try
             {
                 using var stream = new MemoryStream(imageBytes);
-                using var optimizedImage = await OptimizeImageAsync(stream);
-                using var optimizedStream = new MemoryStream();
-                await optimizedImage.SaveAsJpegAsync(optimizedStream);
+                using var optimizedStream = OptimizeImage(stream);
 
                 var uploadParams = new ImageUploadParams
                 {
@@ -157,20 +150,26 @@ namespace Hermes.Core.Services
             }
         }
 
-        private static async Task<Image> OptimizeImageAsync(Stream stream)
+        private static MemoryStream OptimizeImage(Stream stream)
         {
-            var image = await Image.LoadAsync(stream);
+            using var image = SKBitmap.Decode(stream)
+                ?? throw new InvalidDataException("O arquivo não contém uma imagem válida.");
 
-            if (image.Width > ImageConstants.MaxWidthInPixels)
-            {
-                image.Mutate(x => x.Resize(new ResizeOptions
-                {
-                    Size = new Size(ImageConstants.MaxWidthInPixels),
-                    Mode = ResizeMode.Max
-                }));
-            }
+            using var resizedImage = image.Width > ImageConstants.MaxWidthInPixels
+                ? image.Resize(
+                    new SKImageInfo(
+                        ImageConstants.MaxWidthInPixels,
+                        Math.Max(1, (int)Math.Round(
+                            image.Height * (double)ImageConstants.MaxWidthInPixels / image.Width))),
+                    new SKSamplingOptions(SKCubicResampler.CatmullRom))
+                    ?? throw new InvalidOperationException("Não foi possível redimensionar a imagem.")
+                : null;
 
-            return image;
+            using var processedImage = SKImage.FromBitmap(resizedImage ?? image);
+            using var jpegData = processedImage.Encode(SKEncodedImageFormat.Jpeg, 75)
+                ?? throw new InvalidOperationException("Não foi possível codificar a imagem em JPEG.");
+
+            return new MemoryStream(jpegData.ToArray());
         }
     }
 }
